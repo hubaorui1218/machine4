@@ -1,0 +1,9 @@
+pydantic>=2.6
+openai
+python-dotenv
+numpy
+scipy
+pandas
+jsonlines
+tqdm
+datasets # 加载GSM8K数据集
